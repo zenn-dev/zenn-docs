@@ -12,8 +12,8 @@
   },
   "devDependencies": {
     "@secretlint/secretlint-rule-preset-recommend": "^13.1.0",
-    "lint-staged": "^17.6.0",
-    "secretlint": "^13.1.0",
+    "lint-staged": "^17.6.3",
+    "secretlint": "^14.1.0",
     "simple-git-hooks": "^2.14.0"
   },
   "simple-git-hooks": {
