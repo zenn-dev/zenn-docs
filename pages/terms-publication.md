@@ -113,7 +113,7 @@ Publication機能は、そのPublicationに所属するメンバーが利用す�
 
 ## 附則
 
-- 2027年01月12日 改定
+- 2027年01月12日 改定（[diff](https://github.com/zenn-dev/zenn-docs/pull/113/files)）
 - 2026年09月16日 改定（[diff](https://github.com/zenn-dev/zenn-docs/pull/104/files)）
 - 2024年01月22日 改定（[diff](https://github.com/zenn-dev/zenn-docs/pull/75/files)）
 - 2023年01月16日 制定

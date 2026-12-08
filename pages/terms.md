@@ -191,7 +191,7 @@
 
 ## 附則
 
-- 2027年01月12日 改定
+- 2027年01月12日 改定（[diff](https://github.com/zenn-dev/zenn-docs/pull/113/files)）
 - 2025年06月05日 改定（[diff](https://github.com/zenn-dev/zenn-docs/pull/96/files)）
 - 2023年06月07日 改定（[diff](https://github.com/zenn-dev/zenn-docs/pull/63/files)）
 - 2022年04月01日 改定（[diff](https://github.com/zenn-dev/zenn-docs/pull/29/files)）
