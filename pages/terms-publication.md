@@ -1,3 +1,7 @@
+:::message
+2027年1月12日に本特約を改定します。改定後の特約は[こちら](https://github.com/zenn-dev/zenn-docs/blob/terms-2027-01-12/pages/terms-publication.md)、変更箇所は[こちら](https://github.com/zenn-dev/zenn-docs/pull/113/files)からご確認いただけます。
+:::
+
 この特約（以下「本特約」といいます。）は、クラスメソッド株式会社（以下「運営者」といいます。）が提供するサービス「Zenn」（以下「本サービス」といいます。）に付加されるPublication機能の利用者に対して適用されます。
 Publicationの利用者は、本特約に同意したうえでPublication機能を利用するものとします。なお、本特約で使用する用語は、別段の定めがない限り、Zennの利用規約（以下「原規約」といいます。）の定義に従うものとします。
 
